@@ -12,7 +12,7 @@ jobs:
         service: [web, words, db]
 
     env:
-      IMAGE: ${{ secrets.DOCKERHUB_USERNAME }}/wordsmith
+      IMAGE: ${{ secrets.DOCKERHUB_USERNAME }}/wordsmith_if
 
     steps:
       - name: Checkout
